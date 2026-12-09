@@ -17,18 +17,34 @@
       margin-bottom: 1rem;
       border-radius: 4px;
     }
-
+  
     .grid-section,
     .grid-features {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 2rem;
+      align-items: start;
     }
-
-    article {
+  
+    .grid-section article,
+    .grid-features article {
       max-width: 100%;
       min-width: 0;
       overflow-wrap: break-word;
+    }
+  
+    @media (max-width: 900px) {
+      .grid-section,
+      .grid-features {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  
+    @media (max-width: 600px) {
+      .grid-section,
+      .grid-features {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
