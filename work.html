@@ -4,8 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Selected investigations and features by Jonathan Moens, freelance investigative and science journalist.">
   <title>Work | Jonathan Moens</title>
   <link rel="stylesheet" href="style.css">
+
   <style>
     .work-image {
       width: 100%;
@@ -16,37 +18,42 @@
       border-radius: 4px;
     }
 
-    .grid-section {
+    .grid-section,
+    .grid-features {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
       gap: 2rem;
     }
 
     article {
       max-width: 100%;
+      min-width: 0;
+      overflow-wrap: break-word;
     }
   </style>
 </head>
+
 <body>
   <header>
     <h1>WORK</h1>
   </header>
 
-  <nav>
+  <nav aria-label="Main navigation">
     <a href="index.html">Home</a>
-    <a href="work.html">Work</a>
+    <a href="work.html" aria-current="page">Work</a>
     <a href="contact.html">Contact</a>
   </nav>
 
   <main>
     <section>
       <h2>Investigations</h2>
+
       <div class="grid-section">
 
         <article>
           <img src="images/2-science.png" alt="Brain-Scanning Hard Hats" class="work-image">
           <h3>
-            <a href="https://www.science.org/content/article/are-brain-scanning-hard-hats-safety-dream-or-privacy-nightmare" target="_blank">
+            <a href="https://www.science.org/content/article/are-brain-scanning-hard-hats-safety-dream-or-privacy-nightmare" target="_blank" rel="noopener noreferrer">
               Are Brain-Scanning Hard Hats a Safety Dream or Privacy Nightmare?
             </a>
           </h3>
@@ -56,7 +63,7 @@
         <article>
           <img src="images/brain-data-wearables.jpg" alt="Wearable Devices Harvesting Brain Data" class="work-image">
           <h3>
-            <a href="https://www.science.org/content/article/wearable-device-makers-are-harvesting-brain-data-train-ai-without-telling-users" target="_blank">
+            <a href="https://www.science.org/content/article/wearable-device-makers-are-harvesting-brain-data-train-ai-without-telling-users" target="_blank" rel="noopener noreferrer">
               Wearable Device Makers Are Harvesting Brain Data to Train AI Without Telling Users
             </a>
           </h3>
@@ -64,9 +71,9 @@
         </article>
 
         <article>
-          <img src="images/usnitazenes-dea.jpg" alt="Super-Potent Synthetic Opioids Spread Across US" class="work-image">
+          <img src="images/usnitazenes-dea.jpg" alt="Super-Potent Synthetic Opioids Spread Across US" class="work-image" loading="lazy">
           <h3>
-            <a href="https://www.bellingcat.com/news/2026/06/18/super-potent-synthetic-opioids-spread-across-us-amid-fentanyl-crackdown/" target="_blank">
+            <a href="https://www.bellingcat.com/news/2026/06/18/super-potent-synthetic-opioids-spread-across-us-amid-fentanyl-crackdown/" target="_blank" rel="noopener noreferrer">
               Super-Potent Synthetic Opioids Spread Across US
             </a>
           </h3>
@@ -74,9 +81,9 @@
         </article>
 
         <article>
-          <img src="images/coercive-care-undark.jpg" alt="Coercive Care" class="work-image">
+          <img src="images/coercive-care-undark.jpg" alt="Coercive Care" class="work-image" loading="lazy">
           <h3>
-            <a href="https://undark.org/2025/07/25/elder-care-restraints/" target="_blank">
+            <a href="https://undark.org/2025/07/25/elder-care-restraints/" target="_blank" rel="noopener noreferrer">
               Coercive Care: Southern Europe’s Reliance on Elder Restraints
             </a>
           </h3>
@@ -84,26 +91,42 @@
         </article>
 
         <article>
-          <img src="images/nitazenes-bellingcat.png" alt="Chinese Link to Nitazenes" class="work-image">
-          <h3><a href="https://www.bellingcat.com/news/2025/01/20/chinese-link-to-nitazenes-targeting-europe/" target="_blank">Chinese Link to Nitazenes Targeting Europe</a></h3>
+          <img src="images/nitazenes-bellingcat.png" alt="Chinese Link to Nitazenes" class="work-image" loading="lazy">
+          <h3>
+            <a href="https://www.bellingcat.com/news/2025/01/20/chinese-link-to-nitazenes-targeting-europe/" target="_blank" rel="noopener noreferrer">
+              Chinese Link to Nitazenes Targeting Europe
+            </a>
+          </h3>
           <p><em>Bellingcat, Postimees</em> — Investigating the supply chain behind a dangerous class of synthetic opioids entering Europe from China.</p>
         </article>
 
         <article>
-          <img src="images/aroeira1-zoomout.webp" alt="Green Grabbing for Wind Energy" class="work-image">
-          <h3><a href="https://news.mongabay.com/2025/03/brazil-communities-accuse-companies-of-green-grabbing-for-wind-energy/" target="_blank">Green Grabbing for Wind Energy</a></h3>
+          <img src="images/aroeira1-zoomout.webp" alt="Green Grabbing for Wind Energy" class="work-image" loading="lazy">
+          <h3>
+            <a href="https://news.mongabay.com/2025/03/brazil-communities-accuse-companies-of-green-grabbing-for-wind-energy/" target="_blank" rel="noopener noreferrer">
+              Green Grabbing for Wind Energy
+            </a>
+          </h3>
           <p><em>Mongabay, IrpiMedia, The Intercept Brasil</em> — Brazilian communities accuse companies of land grabs tied to wind energy development.</p>
         </article>
 
         <article>
-          <img src="images/science-beos.jpg" alt="India's Brainwave Test" class="work-image">
-          <h3><a href="https://www.science.org/content/article/indian-police-are-trying-read-minds-suspects-over-neuroscientists-objections" target="_blank">India's Brainwave Test</a></h3>
+          <img src="images/science-beos.jpg" alt="India's Brainwave Test" class="work-image" loading="lazy">
+          <h3>
+            <a href="https://www.science.org/content/article/indian-police-are-trying-read-minds-suspects-over-neuroscientists-objections" target="_blank" rel="noopener noreferrer">
+              India's Brainwave Test
+            </a>
+          </h3>
           <p><em>Science Magazine</em> — A look inside a controversial forensic technology still used in Indian courts.</p>
         </article>
 
         <article>
-          <img src="images/undark-tipster-investigation.jpg" alt="Tipster Investigation" class="work-image">
-          <h3><a href="https://undark.org/2023/06/21/in-a-tipsters-note-a-view-of-science-publishings-achilles-heel/" target="_blank">In a Tipster’s Note</a></h3>
+          <img src="images/undark-tipster-investigation.jpg" alt="Tipster Investigation" class="work-image" loading="lazy">
+          <h3>
+            <a href="https://undark.org/2023/06/21/in-a-tipsters-note-a-view-of-science-publishings-achilles-heel/" target="_blank" rel="noopener noreferrer">
+              In a Tipster’s Note
+            </a>
+          </h3>
           <p><em>Undark</em> — A look into how anonymous tips helped expose flaws in science publishing’s accountability systems.</p>
         </article>
 
@@ -112,36 +135,52 @@
 
     <section>
       <h2>Features</h2>
+
       <div class="grid-features">
+
         <article>
-          <img src="images/nyt-lockedin.webp" alt="Locked-In Brain Communication" class="work-image">
-          <h3><a href="https://www.nytimes.com/2022/03/22/science/brain-computer-als-communication.html?smtyp=cur&amp;smid=tw-nytimes" target="_blank">Locked-In Brain Communication</a></h3>
+          <img src="images/nyt-lockedin.webp" alt="Locked-In Brain Communication" class="work-image" loading="lazy">
+          <h3>
+            <a href="https://www.nytimes.com/2022/03/22/science/brain-computer-als-communication.html?smtyp=cur&amp;smid=tw-nytimes" target="_blank" rel="noopener noreferrer">
+              Locked-In Brain Communication
+            </a>
+          </h3>
           <p><em>The New York Times</em> — A patient with ALS uses a brain-computer interface to communicate, marking a major breakthrough in neuroscience and assistive tech.</p>
         </article>
 
         <article>
-          <img src="images/atlantic-compassion.avif" alt="Compassion and Moral Injury" class="work-image">
-          <h3><a href="https://www.theatlantic.com/health/archive/2021/06/pandemic-trauma-moral-injury/619129/" target="_blank">Compassion and Moral Injury</a></h3>
+          <img src="images/atlantic-compassion.avif" alt="Compassion and Moral Injury" class="work-image" loading="lazy">
+          <h3>
+            <a href="https://www.theatlantic.com/health/archive/2021/06/pandemic-trauma-moral-injury/619129/" target="_blank" rel="noopener noreferrer">
+              Compassion and Moral Injury
+            </a>
+          </h3>
           <p><em>The Atlantic</em> — Exploring the emotional toll on healthcare workers during the pandemic and how moral injury continues to haunt them.</p>
         </article>
 
         <article>
-          <img src="images/psychedleics-natgeo.jpg" alt="Psychedelic Therapy and Brain Injury" class="work-image">
-          <h3><a href="https://www.nationalgeographic.com/premium/article/severe-brain-injury-unprecedented-therapy-psychedelic" target="_blank">Psychedelic Therapy and Brain Injury</a></h3>
+          <img src="images/psychedleics-natgeo.jpg" alt="Psychedelic Therapy and Brain Injury" class="work-image" loading="lazy">
+          <h3>
+            <a href="https://www.nationalgeographic.com/premium/article/severe-brain-injury-unprecedented-therapy-psychedelic" target="_blank" rel="noopener noreferrer">
+              Psychedelic Therapy and Brain Injury
+            </a>
+          </h3>
           <p><em>National Geographic</em> — How an unprecedented use of psychedelic therapy may help patients recover from severe brain injuries.</p>
         </article>
+
       </div>
     </section>
 
     <section>
       <h2>More</h2>
-      <p>For a full archive of my work, visit my <a href="https://muckrack.com/jonathan-moens/articles" target="_blank">MuckRack profile</a>.</p>
+      <p>
+        For a full archive of my work, visit my
+        <a href="https://muckrack.com/jonathan-moens/articles" target="_blank" rel="noopener noreferrer">MuckRack profile</a>.
+      </p>
     </section>
   </main>
 
-  <footer>
-  </footer>
   <script data-goatcounter="https://jonamoons.goatcounter.com/count"
-          async src="//gc.zgo.at/count.js"></script>
+          async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
